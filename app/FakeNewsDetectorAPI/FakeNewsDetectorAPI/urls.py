@@ -42,5 +42,5 @@ urlpatterns = [
     path('api-auth/', include('rest_framework.urls')),
 
     # Optional: API documentation
-    path('api/docs/', include_docs_urls(title='News Verification API')),
+    #path('api/docs/', include_docs_urls(title='News Verification API')),
 ]
